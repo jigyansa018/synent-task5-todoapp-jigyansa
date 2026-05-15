@@ -17,10 +17,3 @@ A clean and functional Task Management Web App built as part of the
 - 💾 Tasks persist after page refresh using **localStorage**
 - 🎨 Gradient background UI with smooth design
 
-## 📁 Project Structur
-synent-task5-todoapp-jigyansa/
-│
-├── index.html
-├── style.css
-├── script.js
-└── images/
